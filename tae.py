@@ -18,7 +18,7 @@ CW, CH = 5, 9                      # one character cell in pixels
 COLS, ROWS = 256, 97               # characters across / down  -> window = COLS*CW x ROWS*CH
                                    # (bigger = more detail but slower; 384 x 146 = full HD)
 RAMP = " :;irsXA253hMHGS#988"      # light -> dense
-SUBJECT_RECT = (215, 80, 295, 334) # (x, y, w, h) box around the person in YOUR photo
+SUBJECT_RECT = (10, 40, 1516, 1349) # (x, y, w, h) box around the person in YOUR photo
 REVEAL_SECONDS = 6.8               # how long the reveal takes
 # ---------------------------------------------------------------------------
 
